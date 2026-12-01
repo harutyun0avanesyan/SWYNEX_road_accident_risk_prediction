@@ -1,0 +1,19 @@
+# ==================== DATASETS ====================
+train.csv
+test.csv
+submission.csv
+sample_submission.csv
+
+# ==================== JUPYTER ====================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ==================== VIRTUAL ENVIRONMENTS ====================
+venv/
+.venv/
+
+# ==================== PYTHON ====================
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
