@@ -10,7 +10,6 @@ sample_submission.csv
 
 # ==================== VIRTUAL ENVIRONMENTS ====================
 venv/
-.venv/
 
 # ==================== PYTHON ====================
 __pycache__/
